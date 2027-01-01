@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="1200" height="650" fill="#ede9fe"/>
+<path d="M0 120 C300 80 500 180 1200 90 L1200 0 L0 0 Z" fill="#dbeafe"/>
+<g stroke="#ffffff" stroke-width="22" fill="none" opacity="0.9"><path d="M-20 500 L1220 180"/><path d="M180 -20 L520 670"/><path d="M-20 300 L1220 430"/><path d="M760 -20 L980 670"/></g>
+<g stroke="#c7d2fe" stroke-width="4" fill="none"><path d="M0 180 H1200"/><path d="M0 560 H1200"/><path d="M340 0 V650"/><path d="M900 0 V650"/></g>
+<path d="M150 500 C320 430 360 330 540 350 C720 370 760 220 1030 150" stroke="#4f46e5" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="2 26"/>
+<g font-family="Arial" font-weight="bold" fill="#101a4d">
+<circle cx="150" cy="500" r="26" fill="#4f46e5"/><circle cx="150" cy="500" r="11" fill="#fff"/><text x="105" y="565" font-size="34">Jakarta</text>
+<circle cx="540" cy="350" r="26" fill="#4f46e5"/><circle cx="540" cy="350" r="11" fill="#fff"/><text x="470" y="315" font-size="34">Bogor</text>
+<circle cx="1030" cy="150" r="26" fill="#101a4d"/><circle cx="1030" cy="150" r="11" fill="#fff"/><text x="950" y="115" font-size="34">Bandung</text>
+<text x="60" y="80" font-size="42">Rute Perjalanan</text></g>
+</svg>
