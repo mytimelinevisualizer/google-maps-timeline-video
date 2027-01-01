@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="1200" height="650" fill="#eef2ff"/>
+<circle cx="1020" cy="110" r="70" fill="#fde68a"/>
+<path d="M0 520 L260 300 L470 520 Z" fill="#c7d2fe"/><path d="M330 520 L620 230 L900 520 Z" fill="#a5b4fc"/><path d="M720 520 L980 320 L1200 520 Z" fill="#c7d2fe"/>
+<rect y="500" width="1200" height="150" fill="#ede9fe"/>
+<path d="M120 560 C350 470 520 590 760 480 C900 420 980 470 1080 400" stroke="#4f46e5" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="2 26"/>
+<g font-family="Arial" font-weight="bold" fill="#101a4d">
+<circle cx="120" cy="560" r="24" fill="#4f46e5"/><circle cx="120" cy="560" r="10" fill="#fff"/><text x="55" y="625" font-size="32">Yogyakarta</text>
+<circle cx="620" cy="535" r="24" fill="#4f46e5"/><circle cx="620" cy="535" r="10" fill="#fff"/><text x="545" y="495" font-size="32">Magelang</text>
+<circle cx="1080" cy="400" r="24" fill="#101a4d"/><circle cx="1080" cy="400" r="10" fill="#fff"/><text x="970" y="360" font-size="32">Borobudur</text>
+<text x="60" y="90" font-size="42">Wisata dan Peta</text></g>
+</svg>
